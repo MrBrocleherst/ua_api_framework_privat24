@@ -1,0 +1,4 @@
+base_url: "https://api.privatbank.ua/p24api/pubinfo?json&exchange&coursid=5"
+expected_currencies:
+  - USD
+  - EUR
